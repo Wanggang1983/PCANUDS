@@ -1,0 +1,40 @@
+# ===== 编译产物 =====
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# ===== Visual Studio 用户配置与缓存 =====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vspscc
+
+# ===== 测试与覆盖率 =====
+TestResults/
+*.trx
+*.coverage
+coverage/
+
+# ===== NuGet =====
+packages/
+*.nupkg
+*.snupkg
+!packages/build/
+
+# ===== 系统与临时文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
